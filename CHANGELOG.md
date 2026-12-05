@@ -5,6 +5,36 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.0.2] 26.3 - 06-12-2026
+### Updated
+  - Animatica
+  - Better Clouds
+  - Better Block Entities
+  - Better Stats
+  - Chat Heads
+  - Entity Model Features
+  - Entity Texture Features
+  - Entity Culling
+  - More Culling
+  - Fabric API
+  - OptiGUI
+  - Sodium
+  - Mod Menu
+  - Sodium Extra
+  - AudioPlayer
+  - Reese's Sodium Options
+  - Lithium
+  - Modernfix-mVUS
+  - ModMenu
+  - Polytone
+  - Presence Footsteps
+  - Sound Physics Remastered
+  - Zoomify
+### Removed
+  - No Chat Reports
+### Note
+  - Removed no chat reports [learn more](https://minecraft.pl/en/news/mojang-orders-removal-of-no-chat-reports-mods-from-curseforge)
+
 ## [13.0.1] 26.3 - 07-11-2026
 ### Updated
   - Animatica
