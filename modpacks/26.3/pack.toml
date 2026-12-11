@@ -1,12 +1,12 @@
 name = "CoreOptimized"
 author = "SniperXJohn"
-version = "13.0.2"
+version = "13.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "091a89529d138b87e639a0d7306843c39008866150c67c089373b16fb6b4e55a"
+hash = "763ad9c947d202e08d78b6ad637c244d0e4414987551efa3b71826c067061fe6"
 
 [versions]
 fabric = "0.20.1"

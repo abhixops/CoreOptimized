@@ -5,6 +5,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.0.3] 26.3 - 12-12-2026
+### Updated
+  - Sodium
+  - Sodium Extra
+  - Reese's Sodium Options
+  - Lithium
+  - Entity Texture Features
+  - Entity Model Features
+  - Spark
+  - Animatica
+  - Better Clouds
+  - Visuality
+  - Entity Culling
+  - LambDynamicLights
+  - Mod Menu
+  - Not Enough Animations
+  - Zoomify
+  - Sound Physics Remastered
+  - Polytone
+  - Dynamic FPS
+
 ## [13.0.2] 26.3 - 06-12-2026
 ### Updated
   - Animatica
