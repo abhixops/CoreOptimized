@@ -1,5 +1,13 @@
 # Mod list
 
+Every mod and resource pack included in CoreOptimized, by Minecraft version.
+
+| Symbol | Meaning |
+|--------|---------|
+| ✅ | Included |
+| ❌ | Not included yet (mod not updated for this Minecraft version) |
+| 🛑 | Removed from the pack |
+
 | Mod Name                                | 1.21.1 | 1.21.10 | 1.21.11 | 26.1 | 26.1.1 | 26.1.2 | 26.2   | 26.3   | 26.4   |
 |-----------------------------------------|--------|--------|--------|--------|--------|--------|--------|--------|--------|
 | [ETF] Entity Texture Features           | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
@@ -30,7 +38,6 @@
 | Held Item Info                          | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | ImmediatelyFast                         | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Iris Shaders                            | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
-| Jade                                    | 🛑     | 🛑     | 🛑     | 🛑     | 🛑     | 🛑     | 🛑     | 🛑     | 🛑     |
 | LambDynamicLights                       | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Lithium                                 | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Mod Menu                                | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
@@ -63,16 +70,17 @@
 | YOSBR                                   | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Zoomify                                 | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 
-!!! note "Changes"
-    - Replaced mods
+## Replaced mods
 
-        | Original Mod | New Mod |
-        |-------------|--------------|
-        | Animatica   | Animatica-refabricated |
-        | Modernfix   | Modernfix-mVUS |
-        | Enhanced Block Entities | Better Block Entities |
+| Original mod | Replaced by |
+|--------------|-------------|
+| Animatica | Animatica Refabricated |
+| ModernFix | ModernFix-mVUS |
+| Enhanced Block Entities | Better Block Entities |
 
-??? example "Click to view discontinued mods."
+## Discontinued mods
+
+??? example "Click to view discontinued mods"
     | Mod Name                                | Mod Name                                | Mod Name                                |
     |-----------------------------------------|-----------------------------------------|-----------------------------------------|
     | Armor Poser                             | FabricSkyboxes                          | Just Enough Items                       |
@@ -83,7 +91,7 @@
     | CIT Resewn                              | Indium                                  | Shulker+                                |
     | Dynamic Lights                          | Item Scroller                           | Tweakeroo                               |
     | Enchant Icons                           | Jade                                    | WorldEdit                               |
-    | Even Better Enchants                    | Model Gap Fix                           | Reese's Sodium Options                  |
+    | Even Better Enchants                    | Model Gap Fix                           |                                         |
 
-!!! warning "Discontinuation Warning"
-    We have removed these mods from the modpack to ensure that players can join any multiplayer server without issues. Based on feedback from our beta testers, several servers do not allow or support the aforementioned mods. We appreciate your understanding as we strive to maintain broad compatibility and improve the overall gameplay experience.
+!!! warning "Why were these removed?"
+    These mods were removed so that players can join any multiplayer server without issues. Feedback from beta testers showed that many servers do not allow or support them.

@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
   - First alpha release for MC 26.4
 ### Changed
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
 
 ## [13.0.3] 26.3 - 12-12-2026
 ### Updated
@@ -134,7 +134,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [13.0.0-alpha.1] 26.3 - 01-10-2026
 ### Changed
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
   - Updated and enforced Fabric Loader 0.19.5.
 
 ## [12.0.2] 26.2 - 14-09-2026
@@ -251,7 +251,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [12.0.0-alpha.1] 26.2 - 28-06-2026
 ### Changed
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
   - Updated and enforced Fabric Loader 0.19.3.
 
 ## [11.2.1] 26.1.2 - 21-06-2026
@@ -368,7 +368,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [11.2.0-alpha.1] 26.1.2 - 15-04-2026
 ### Changed
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
   - Updated and enforced Fabric Loader 0.19.1.
 
 ## [11.1.0-alpha.2] 26.1.1 - 12-04-2026
@@ -423,7 +423,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [11.0.0-alpha.1] 26.1 - 30-03-2026
 ### Changed
   - Alpha release of 26.1
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
   - Versioning system has changed.
   - Please do not use for your regular world, wait for next release.
 
@@ -604,7 +604,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.8.0-alpha.1] 1.21.11 - 13-12-2025
 ### Changed
   - Alpha release of 1.21.11
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
 
 ## [1.7.1] 1.21.10 - 13-12-2025
 ### Added
@@ -707,7 +707,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.7.0-alpha.1] 1.21.10 - 01-10-2025
 ### Changed
   - Alpha release of 1.21.10
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
 
 ## [1.6.0-alpha.3] 1.21.9 - 05-11-2025 ⚠️
 ### Added
@@ -764,7 +764,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.6.0-alpha.1] 1.21.9 - 01-10-2025
 ### Changed
   - Alpha release of 1.21.9
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
 
 ## [1.5.4] 1.21.8 - 24-09-2025
 ### Updated
@@ -849,7 +849,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.5.0-alpha.1] 1.21.8 - 19-07-2025
 ### Changed
   - Alpha release of 1.21.8
-  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click)
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
 
 ## [1.4.0-beta.1] 1.21.7 - 19-07-2025
 ### Updated
@@ -877,7 +877,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changes
   - Initial alpha release.
   - Stable and tested.
-  - [Click Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click) for modlist.
+  - [Click Here](https://coreoptimized.readthedocs.io/en/latest/mods/) for modlist.
   - Capes config crashes the game, please edit the file, we will fix this in next update.
 
 ## [1.3.0-alpha.4] 1.21.6 - 05-07-2025 ⚠️⚠️
@@ -987,7 +987,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changes
   - Initial alpha release.
   - Don't use for your survival environments.
-  - [Click Here](https://coreoptimized.readthedocs.io/en/latest/mods/Click) for modlist.
+  - [Click Here](https://coreoptimized.readthedocs.io/en/latest/mods/) for modlist.
 
 ## [1.2.0-beta.6] 1.21.5 - 15-06-2025
 ### Added

@@ -1,8 +1,8 @@
-site_name: CoreOptimized Documentation
+site_name: CoreOptimized
 site_url: https://coreoptimized.readthedocs.io
-site_description: CoreOptimized modpack Documentation.
+site_description: Documentation for CoreOptimized, a vanilla-like Minecraft modpack focused on performance and quality of life.
 repo_url: https://github.com/abhixops/CoreOptimized
-repo_name: CoreOptimized
+repo_name: abhixops/CoreOptimized
 edit_uri: blob/master/docs/
 theme: 
   name: material
@@ -14,6 +14,9 @@ theme:
     - navigation.expand
     - navigation.top
     - navigation.indexes
+    - content.action.edit
+    - search.suggest
+    - search.highlight
   locale: en
   logo: assets/coreoptimized-logo.png
   favicon: assets/favicon.ico
@@ -25,7 +28,7 @@ theme:
     - scheme: slate
       toggle:
         icon: material/weather-sunny
-        name: Dark mode
+        name: Switch to light mode
       primary: green
       accent: deep purple
 
@@ -33,7 +36,7 @@ theme:
     - scheme: default
       toggle:
         icon: material/weather-night
-        name: Light mode
+        name: Switch to dark mode
       primary: blue
       accent: deep orange
 
@@ -58,9 +61,15 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
-  - pymdownx.superfences
 
-copyright: Copyright &copy; abhixops 2026.
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Mod list: mods.md
+  - FAQ: faq.md
+  - Support: support.md
+
+copyright: Copyright &copy; 2026 abhixops. Released under the MIT License.
 
 extra: 
   social:
