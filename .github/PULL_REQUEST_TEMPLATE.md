@@ -1,21 +1,10 @@
-## Overview
-<!-- Brief description of changes -->
+**MC version:** <!-- e.g. 26.4 -->
 
-- **Type:** [New Mod(s) / Mod Update / Config / Bug Fix / Other]
-- **MC Version(s):** 
+## What changed
+<!-- Mods added / removed / updated, config tweaks, fixes -->
+- 
 
-## Changes
-<!-- List key changes -->
-1. 
-2. 
-
-## Testing
-- [ ] Tested in-game
-- [ ] No conflicts with existing mods
-- [ ] Packwiz build verified
-- [ ] Performance verified
-- [ ] Documentation updated
-
-### Notes
-<!-- Important info or breaking changes -->
-
+## Checklist
+- [ ] Launches and loads into a world
+- [ ] `packwiz refresh` run and CurseForge export updated
+- [ ] CHANGELOG updated
