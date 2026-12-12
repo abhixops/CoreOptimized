@@ -1,0 +1,13 @@
+name = "Held Item Info"
+filename = "held-item-info-1.9.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tEcWzCZz/versions/W2U9OxsK/held-item-info-1.9.5.jar"
+hash-format = "sha512"
+hash = "fc8cad2c32b88b839794653853958c22aeb8a48f560427180bce4c9635c1d3ee32e8eca84ed451293559978b5771a728e6f05810844841402315600ffcf2e0af"
+
+[update]
+[update.modrinth]
+mod-id = "tEcWzCZz"
+version = "W2U9OxsK"

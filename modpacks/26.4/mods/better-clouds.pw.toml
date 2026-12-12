@@ -1,0 +1,13 @@
+name = "Better Clouds"
+filename = "better-clouds-1.16.0-beta.3+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5srFLIaK/versions/6Yz8Vcoa/better-clouds-1.16.0-beta.3%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "ea5e86f3a6e90f8a4871054fc12fb372312a3c7cea89facff345f3ce816e12da30f9c774a0d0bfffa54db35d3ab53307eaac3b9b4f740f1d69fb03dfa0a8f61c"
+
+[update]
+[update.modrinth]
+mod-id = "5srFLIaK"
+version = "6Yz8Vcoa"
