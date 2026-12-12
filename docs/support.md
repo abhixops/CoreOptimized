@@ -1,31 +1,39 @@
-# Support for CoreOptimized
+# Support
 
-Welcome to the support page for **CoreOptimized**! If you encounter any issues or have questions while using the modpack, we are here to help.
+If you run into a problem, check the common issues below first. If that does not help, reach out through [Discord](https://discord.gg/qWc7c6tZPP) or [GitHub](https://github.com/abhixops/CoreOptimized/issues).
 
-## Common Issues and Solutions
+## Common issues
 
-### 1. Installation Problems
-- **Issue**: Unable to find CoreOptimized in the ATLauncher "Packs" tab.
-  - **Solution**: Make sure you have a stable internet connection and that ATLauncher is up to date. Try refreshing the Packs tab or restarting the launcher.
+### Installation
 
-- **Issue**: The installation gets stuck while downloading mods.
-  - **Solution**: This may be due to server or network issues. Cancel the installation and try again after a few minutes. If the problem persists, check your firewall settings or disable any VPNs that might be causing issues.
+??? question "I can't find CoreOptimized in my launcher"
+    Search for **Core Optimized** (with a space). Make sure your launcher is up to date and that you are searching the **Modrinth** or **CurseForge** source. Restarting the launcher can also help.
 
-### 2. Game Crashes or Performance Issues
-- **Issue**: Minecraft crashes when launching CoreOptimized.
-  - **Solution**: Ensure that you have assigned enough RAM to Minecraft in ATLauncher. Go to the "Settings" tab and increase the memory allocated to at least 4GB.
+??? question "Installation gets stuck while downloading mods"
+    This is usually a temporary network or server issue. Cancel and try again after a few minutes. If it keeps happening, check your firewall and turn off any VPN or proxy.
 
-- **Issue**: Poor performance or lag during gameplay.
-  - **Solution**: Lower the video settings in Minecraft and make sure that no other resource-intensive applications are running in the background.
+### Crashes and performance
 
-## Getting Additional Help
+??? question "The game crashes on launch"
+    - Allocate at least **4 GB of RAM** in your launcher's instance settings.
+    - Remove any mods you added yourself, then try again.
+    - Make sure you installed the modpack version that matches your Minecraft version.
 
-### GitHub Issues
-If the above solutions do not solve your problem, feel free to open an issue on our [GitHub repository](https://github.com/asabhi6776/CoreOptimized/issues). Please include as much information as possible, such as error messages, logs, and steps to reproduce the issue.
+??? question "The game lags or has low FPS"
+    - Lower **Render Distance** and **Simulation Distance** in Video Settings.
+    - Turn off shaders if you enabled any.
+    - Close other heavy programs running in the background.
+    - Update your graphics drivers.
 
-### Community Support
-Join our community on [Discord](https://discord.gg/qWc7c6tZPP) to get help from other players and developers. This is a great place to ask questions, report issues, and share your experiences.
+## Reporting a bug
 
-### FAQ
-Visit the [FAQ](faq.md) page for answers to frequently asked questions about CoreOptimized.
+Open an issue on [GitHub](https://github.com/abhixops/CoreOptimized/issues) and include:
 
+- The **modpack version** and **Minecraft version**
+- The **launcher** you use
+- What happened and the steps to reproduce it
+- Your **crash report** or `latest.log`, uploaded to [mclo.gs](https://mclo.gs/), with the link pasted in the issue
+
+## Community
+
+Join our [Discord server](https://discord.gg/qWc7c6tZPP) to ask questions, share feedback and get help from other players.

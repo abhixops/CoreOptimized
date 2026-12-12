@@ -1,67 +1,35 @@
-# ***FAQ***
-
-Welcome to the FAQ section for **CoreOptimized**, a Vanilla-like modpack focused on performance optimization and quality of life (QoL) enhancements for Minecraft.
-
----
+# FAQ
 
 ## What is CoreOptimized?
 
-**CoreOptimized** is a modpack designed to enhance Minecraft's performance and improve the gaming experience with various QoL changes, while maintaining the vanilla feel of the game.
+CoreOptimized is a Fabric modpack that improves Minecraft's performance and adds quality-of-life changes while keeping the vanilla feel of the game.
 
----
+## Which Minecraft versions are supported?
 
-## How can I install CoreOptimized?
+CoreOptimized is available for Minecraft **1.21.1 to 1.21.11** and **26.1 to 26.4**, on the Fabric loader. Releases for the newest Minecraft version may start as alpha or beta builds. The [mod list](mods.md) shows which mods are included in each version.
 
-CoreOptimized is available on the Modrinth platform and can be installed using the following launchers:
+## How do I install it?
 
-- **[ATLauncher](https://atlauncher.com)**
-- **[Prism Launcher](https://prismlauncher.org)**
-- **[Modrinth Launcher](https://modrinth.com)**
+Install it from **Modrinth** or **CurseForge** using the Modrinth App, CurseForge App, Prism Launcher, ATLauncher or MultiMC. See the [installation guide](installation.md) for step-by-step instructions.
 
-For detailed documentation [click here](installation.md).
+## Can I join multiplayer servers with it?
 
----
+Yes. Every mod in the pack works client-side, so you can join vanilla servers. Mods that servers commonly disallow have been removed. See [discontinued mods](mods.md#discontinued-mods).
 
-## What does the modpack include?
+## Can I use shaders?
 
-The modpack includes:
+Yes. The pack includes **Iris**, so you can add any Iris-compatible shader pack from **Options → Video Settings → Shader Packs**. No shader pack is bundled by default, to keep performance high.
 
-- **Resource Packs**: Enhance the visual quality of the game.
-- **Shaderpacks**: Improve graphics and lighting effects.
-- **Performance Mods**: Optimize the game for smoother performance.
-- **QoL Mods**: Add minor improvements to gameplay for a better experience.
+## Can I add my own mods?
 
-These additions ensure a high-performance experience without losing the vanilla feel of Minecraft.
+Yes, as long as they support Fabric and your Minecraft version. Mods you add yourself are not supported, so please remove them before reporting a bug.
 
----
+## What license is CoreOptimized under?
 
-## Where can I find more information or support?
+The **[MIT License](https://github.com/abhixops/CoreOptimized/blob/master/LICENSE)**. Each included mod keeps its own license.
 
-- **Documentation**: Visit the [CoreOptimized Wiki](https://coreoptimized.readthedocs.io) for detailed information.
-- **Community Support**: Join the [Discord Server](https://discord.gg/qWc7c6tZPP) to connect with the community and get assistance.
+## Where can I get help?
 
----
-
-## What is the license for CoreOptimized?
-
-CoreOptimized is licensed under the **[MIT License](https://github.com/asabhi6776/CoreOptimized/blob/master/LICENSE)**, providing freedom for the community to use, modify, and distribute the modpack.
-
----
-
-## Are there any future plans for CoreOptimized?
-
-Yes! The roadmap includes:
-
-- **Expanding the Wiki**: Adding more guides and detailed documentation.
-- **Regular Updates**: Including new mods and improvements based on user feedback.
-- **Curseforge Support**: Working on curseforge modpack.
-
-Stay updated by visiting the [GitHub Repository](https://github.com/asabhi6776/CoreOptimized) and joining the Discord server.
-
----
-
-## Have more questions?
-
-If you have further questions or need additional help, feel free to ask in the [Discord community](https://discord.gg/qWc7c6tZPP) or refer to the [Wiki](https://coreoptimized.readthedocs.io).
-
----
+- **Discord:** [join the server](https://discord.gg/qWc7c6tZPP) to ask the community.
+- **GitHub:** [open an issue](https://github.com/abhixops/CoreOptimized/issues) to report a bug.
+- **Support page:** see [common issues and fixes](support.md).

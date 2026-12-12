@@ -1,30 +1,35 @@
-# **CoreOptimized**
+# CoreOptimized
 
-<div align="center">
-  <a href="https://wabbanode.com/affiliate/coreoptimizedbysniperxjohn"><img src="https://cdn.modrinth.com/data/cached_images/1ed68340363cdaae11ce5f17d16d9d7c11bbe197.png"/></a>
-</div>
+Welcome to the official documentation for **CoreOptimized**, a vanilla-like Fabric modpack for Minecraft focused on performance and quality of life.
 
-Welcome to the official documentation for **CoreOptimized**! This project is a performance-optimized modpack that provides a great gaming experience, focusing on efficient resource usage and Quality of Life (QoL) enhancements. Whether you're a player looking for a smoother Minecraft experience or you're just curious about how CoreOptimized works, you've come to the right place.
+CoreOptimized keeps the game feeling like vanilla. It adds no tech trees, magic systems or new progression. It makes Minecraft run faster and smoother, and adds small conveniences that respect vanilla balance.
 
-CoreOptimized is built with performance and quality in mind, ensuring that your gameplay is smooth and enjoyable. This documentation will help you understand how to install, configure, and make the most out of CoreOptimized.
+## Key features
 
-List of Mods: [Click Here](mods.md)
+- **Performance:** Sodium, Lithium, FerriteCore, ModernFix, ImmediatelyFast and Entity Culling optimize rendering, game logic and memory use.
+- **Quality of life:** carefully chosen mods such as Zoomify, Mouse Tweaks, Chat Heads and Dynamic FPS.
+- **Visuals:** optional shader support through Iris, plus lightweight touches like Better Clouds and Fresh Animations.
+- **Multiplayer friendly:** every mod is client-side safe, so you can join vanilla servers.
 
-## Key Features
+See the full [mod list](mods.md) for what is included in each Minecraft version.
 
-- **High Performance**: CoreOptimized is designed to make the best use of available system resources, ensuring that Minecraft runs efficiently and smoothly.
-- **Quality of Life Mods**: Contains a curated set of QoL mods that enhance your gameplay without altering the core mechanics too much, making your experience more enjoyable.
+## Getting started
 
-## Getting Started
-
-To get started, head over to the [Installation Guide](installation.md) to learn how to set up CoreOptimized. After that, explore the [User Guide](user_guide.md) to understand its capabilities and how you can harness its full potential.
+1. Follow the [installation guide](installation.md) for your launcher.
+2. Check the [FAQ](faq.md) for common questions.
+3. If something goes wrong, see the [support page](support.md).
 
 ## Contributing
 
-CoreOptimized is an open-source project, and we welcome contributions! Check out our [Contributing Guide](https://github.com/asabhi6776/CoreOptimized/blob/master/CONTRIBUTING.md) to find out how you can help improve CoreOptimized.
+CoreOptimized is open source and contributions are welcome. Read the [contributing guide](https://github.com/abhixops/CoreOptimized/blob/master/CONTRIBUTING.md) to get started.
 
-## Need Help?
+## Need help?
 
-If you have any questions or run into issues, visit our [Support](support.md) section or feel free to open an issue on our [GitHub repository](https://github.com/abhixops)
+Ask in our [Discord server](https://discord.gg/qWc7c6tZPP) or open an issue on [GitHub](https://github.com/abhixops/CoreOptimized/issues).
 
-Happy gaming with CoreOptimized!
+---
+
+<div align="center">
+  <p><strong>Hosting partner</strong></p>
+  <a href="https://wabbanode.com/affiliate/coreoptimizedbysniperxjohn"><img src="https://cdn.modrinth.com/data/cached_images/1ed68340363cdaae11ce5f17d16d9d7c11bbe197.png" alt="WabbaNode server hosting"/></a>
+</div>
