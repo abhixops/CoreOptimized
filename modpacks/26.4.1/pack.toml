@@ -1,0 +1,13 @@
+name = "CoreOptimized"
+author = "SniperXJohn"
+version = "14.1.0-alpha.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a9251a1b0f2ef78b039c9115123d8ee753ef8cf105c2033bb2d03149cfd7dc56"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"

@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [14.1.0-alpha.1] 26.4.1 - 20-12-2026
+### Added
+  - First alpha release for MC 26.4.1
+### Changed
+  - See modlist [Here](https://coreoptimized.readthedocs.io/en/latest/mods/)
+### Notes
+  - There will be no more updates for 26.4
+  - 26.4.1 fixes bugs and crashes from 26.4
+
 ## [14.0.0-alpha.1] 26.4 - 12-12-2026
 ### Added
   - First alpha release for MC 26.4
