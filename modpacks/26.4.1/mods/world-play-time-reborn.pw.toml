@@ -1,0 +1,13 @@
+name = "World Play Time Reborn"
+filename = "worldplaytimereborn-1.2.6+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NDcygmHf/versions/Ca2BrLrr/worldplaytimereborn-1.2.6%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "dc3acf46287a4f170bdd0feaf82fa7530f9bcb6ac568142e7b3216fa79e6017627186fd33053fe96ee876a46defba9e58296425bbe6a052135de65db78cc2dda"
+
+[update]
+[update.modrinth]
+mod-id = "NDcygmHf"
+version = "Ca2BrLrr"
