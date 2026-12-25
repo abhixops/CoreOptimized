@@ -1,0 +1,13 @@
+name = "Boat Item View"
+filename = "boatiview-fabric-0.0.12-26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BdKIyOLe/versions/7eqGnyQf/boatiview-fabric-0.0.12-26.4.1.jar"
+hash-format = "sha512"
+hash = "3b0c4815137457a93c379d986ad65d8899b9a518c8405c47eb5e40e139a7964b5cfa3e8e303c2ba2643270fe8648b7f9f57d23790d51d328c5642c015895cb48"
+
+[update]
+[update.modrinth]
+mod-id = "BdKIyOLe"
+version = "7eqGnyQf"

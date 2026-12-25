@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "70d34b3b049f27dbf9b4851a63b263bec1ccbcf61088e435b54cb508bbfa3175"
+hash = "e4f9768c9374a02f3ec213ee73227d81fc1cc4c8ab4aca8053de609dfb8359d3"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "16b677c3b7afabf8caa567a8743c04a3f77d005dd58ea54f1b396b2d5fda0729"
+hash = "1e7b1dcc7fb4eb09daaea1ff6023615c5a55636460de7be2210efaeb974742e1"
 
 [[files]]
 file = "config/yosbr/config/BBEConfig.json"
@@ -54,7 +54,7 @@ hash = "58242ef3075b166845e0081281b01113a55b9d095104a68b167e7b4bc08b87c5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "dcd7e56974aa23484f8bfec88fc6f364e866c6a7a42f47240f990e046d6da4a2"
+hash = "0249d95ea1d8be54921dcca4151fdec186416b58e306a69e82ae688668b3ea24"
 
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
@@ -68,7 +68,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "e3ce27a932f12d472c566cf3a82b9e829d215cfc9f4559eaac87c65d3b22d8ea"
+hash = "9affd0cd475a8ad6f20b351334814e77ee878e1d8b227b661f17135788083653"
 metafile = true
 
 [[files]]
@@ -92,13 +92,23 @@ hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
 metafile = true
 
 [[files]]
+file = "mods/boat-item-view.pw.toml"
+hash = "38e493ceed96e28c9c2bcccadd209f5c00ddfe5cd1842d3337789a5addc3d950"
+metafile = true
+
+[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
 metafile = true
 
 [[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "d23ae9da6bbb3329fe4229af4c2fdc8ef8889e5081ee677de846fdc0aaec5222"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "2b11de6681e767c38524543dc14bff41cd7efab58160ef5251bb1f18b42cbe09"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
@@ -109,6 +119,11 @@ metafile = true
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "71379c640b8f8ee63663951ad8144206c330bdb5c6864db8b28c84fd8bee1c09"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "361d884a5475e301ee6606f56861fc7da16e581747ec63513a8525eead41ac31"
 metafile = true
 
 [[files]]
@@ -133,7 +148,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -153,7 +168,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
 metafile = true
 
 [[files]]
@@ -183,7 +198,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
+hash = "2cd0281ebffd039d1a793b4d4bffee867e4e9b91cf8911f22eb247075916c8ab"
 metafile = true
 
 [[files]]
@@ -209,6 +224,16 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
+metafile = true
+
+[[files]]
+file = "mods/optigui.pw.toml"
+hash = "6fc26a1446e54ed4b5da339d9a257ef6c96ef3472e14e41fb15a1728b45f2458"
+metafile = true
+
+[[files]]
+file = "mods/paginatedadvancements.pw.toml"
+hash = "11f9d4eab92c2adc17b3c2b53e78f063acf551b8c4ba72b5a8caa8789f9e9a6e"
 metafile = true
 
 [[files]]
@@ -253,7 +278,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "00df37dc62293de44beb97e2d2018f9836d687e1220c20cf2af1996abfcfe0e4"
+hash = "2bcc000cbc32597fbbcab1a3e9709f1d4c509bc1f27c6bd4f6ae69f6a73241dd"
 metafile = true
 
 [[files]]
@@ -292,7 +317,7 @@ hash = "5c353417428ccd7e9182d2a4ff226640dcea2af2d90b9a0876219545be60577c"
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "817c682d213e4d8ef43a4b1c674c17970b2368dee45b793f53e009f4f4a95384"
+hash = "cfc5f77310fc0eec1536c849cff56c796beb3a76e776c115c0c171a41bee4d1e"
 metafile = true
 
 [[files]]

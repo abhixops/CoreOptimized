@@ -19,14 +19,14 @@ Every mod and resource pack included in CoreOptimized, by Minecraft version.
 | Better Statistics Screen                | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | BetterF3                                | ✅     | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
 | BetterGrassify                          | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
-| Boat Item View                          | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     |
+| Boat Item View                          | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Capes                                   | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
-| Chat Animation [Smooth Chat]            | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
+| Chat Animation [Smooth Chat]            | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ✅     |
 | Chat Heads                              | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Cloth Config API                        | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
-| Continuity                              | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
+| Continuity                              | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ✅     |
 | Cubes Without Borders                   | ✅     | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
-| Debugify                                | ✅     | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     |
+| Debugify                                | ✅     | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Dynamic FPS                             | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | EBE (Better Block entities)             | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | Entity Culling                          | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
@@ -48,8 +48,8 @@ Every mod and resource pack included in CoreOptimized, by Minecraft version.
 | Mouse Tweaks                            | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
 | No Chat Reports                         | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | 🛑     | 🛑     | 🛑     |
 | Not Enough Animations                   | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |
-| OptiGUI                                 | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
-| Paginated Advancements & Custom Frames  | ✅     | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
+| OptiGUI                                 | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ✅     |
+| Paginated Advancements & Custom Frames  | ✅     | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ❌     | ✅     |
 | Polytone                                | ✅     | ✅     | ❌     | ❌     | ❌     | ✅     | ✅     | ✅     | ❌     | ❌     |
 | Presence Footsteps                      | ✅     | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ❌     | ✅     |
 | Puzzle                                  | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ❌     | ❌     |
